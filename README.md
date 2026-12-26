@@ -1,5 +1,5 @@
-<a href="https://www.linkedin.com/in/krishna-para">
-  <img src="./header.svg" width="100%" alt="Krishna Para — Full-Stack Developer. B.Tech at NSUT Delhi. Open to SDE roles and internships.">
+<a href="https://dead-keys-server-production.up.railway.app">
+  <img src="./hero.gif" width="100%" alt="Krishna Para, Full-Stack Developer. B.Tech at NSUT Delhi. Open to SDE roles and internships. Animated scene from my game Dead Keys: each letter of my name fires a shot at a zombie.">
 </a>
 
 <p align="center">
@@ -8,19 +8,19 @@
   <a href="https://dead-keys-server-production.up.railway.app"><img src="./btn-play.svg" height="46" alt="Play Dead Keys"></a>
 </p>
 
-<img src="./stats.svg" width="100%" alt="4 full-stack projects · 3 live in production · 350+ LeetCode problems · 8.55 CGPA at NSUT Delhi">
+<img src="./bento.svg" width="100%" alt="I build full products end to end. 350+ LeetCode problems in C++. B.Tech Electrical Engineering, NSUT Delhi, CGPA 8.55. 3 apps live in production. 39 WPM typing speed. Tech stack: C++, JavaScript, TypeScript, React, Next.js, Node.js, Express, Socket.io, PostgreSQL, MongoDB, Docker and more.">
 
-<br>
+<br><br>
 
-## 🚀 Featured projects
+<img src="./title-projects.svg" width="100%" alt="Things I've built">
 
 <p align="center">
-  <a href="https://dead-keys-server-production.up.railway.app"><img src="./card-dead-keys.svg" width="49%" alt="Dead Keys — multiplayer zombie typing game. React, Socket.io, PostgreSQL, Node.js. Live on Railway."></a>
-  <a href="https://github.com/Krishna-para/LinkVault"><img src="./card-linkvault.svg" width="49%" alt="LinkVault — smart bookmark manager with a Chrome extension. React, PostgreSQL, Docker, Node.js."></a>
+  <a href="https://dead-keys-server-production.up.railway.app"><img src="./card-dead-keys.svg" width="49%" alt="Dead Keys: type words to shoot zombies and race friends live. React, Socket.io, PostgreSQL. Live on Railway."></a>
+  <a href="https://github.com/Krishna-para/LinkVault"><img src="./card-linkvault.svg" width="49%" alt="LinkVault: save any link and find it again in seconds. React, PostgreSQL, Docker."></a>
 </p>
 <p align="center">
-  <a href="https://three-interviewiq-client-1lxi.onrender.com/"><img src="./card-interviewiq.svg" width="49%" alt="InterviewIQ — AI mock interviews from your resume. React, MongoDB, Razorpay, Node.js. Live on Render."></a>
-  <a href="https://vingo-frontend-k9tr.onrender.com/"><img src="./card-vingo.svg" width="49%" alt="Vingo — food delivery with live map tracking. React, Socket.io, MongoDB, Node.js. Live on Render."></a>
+  <a href="https://three-interviewiq-client-1lxi.onrender.com/"><img src="./card-interviewiq.svg" width="49%" alt="InterviewIQ: practice interviews built from your resume. React, MongoDB, OpenRouter. Live on Render."></a>
+  <a href="https://vingo-frontend-k9tr.onrender.com/"><img src="./card-vingo.svg" width="49%" alt="Vingo: order food and watch the rider live on a map. MERN, Socket.io, Leaflet. Live on Render."></a>
 </p>
 
 <p align="center">
@@ -33,15 +33,6 @@
 
 <br>
 
-## 🛠️ Tech I work with
-
-<img src="./stack.svg" width="100%" alt="Tech stack: C++, JavaScript, TypeScript, React, Next.js, Redux, Tailwind, Vite, Node.js, Express, Socket.io, JWT, Razorpay, PostgreSQL, MongoDB, Firebase, Cloudinary, Docker, GitHub Actions, Jest, Git, Railway">
-
-<br>
-
-## 👋 About me
-
-- 🎓 **B.Tech, Electrical Engineering** at NSUT Delhi · CGPA **8.55**
-- 💻 I build **complete products** — frontend, backend, database, real-time features, payments and deployment
-- 🧠 **350+ LeetCode problems** solved in C++ (129 easy · 200 medium · 14 hard)
-- 🎯 **Open to SDE roles & internships** — the fastest way to reach me is [email](mailto:krishna_ug23@nsut.ac.in) or [LinkedIn](https://www.linkedin.com/in/krishna-para)
+<a href="https://www.linkedin.com/in/krishna-para">
+  <img src="./footer.svg" width="100%" alt="Thanks for playing. Reach me on LinkedIn or by email.">
+</a>
